@@ -1,7 +1,5 @@
 ## Sebastian, Software Developer in :de:
 
-Hi there!
-</br></br>
 Becoming lazier every day
 </br>
 by automating the hassle away!
